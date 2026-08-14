@@ -143,3 +143,4 @@ class SimulationOutput(BaseModel):
     scenarios: Dict[str, ScenarioResult]
 
     assumptions: Dict[str, float]
+    
