@@ -6,3 +6,4 @@ __pycache__/
 .pytest_cache/
 .env
 "@ | Set-Content .gitignore
+node_modules/
