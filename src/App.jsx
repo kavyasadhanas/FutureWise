@@ -2,7 +2,10 @@ import React, { useState } from "react";
 import { Routes, Route, useNavigate } from "react-router-dom";
 
 import Home from "./pages/Home.jsx";
+import StudyAbroad from "./pages/StudyAbroad.jsx";
+import CareerChange from "./pages/CareerChange.jsx";
 import "./App.css";
+import DecisionDashboard from "./pages/DecisionDashboard.jsx";
 
 const API_URL = "http://127.0.0.1:8000";
 
@@ -851,7 +854,6 @@ function CarSimulation() {
 function App() {
   return (
     <Routes>
-
       <Route
         path="/"
         element={<Home />}
@@ -863,13 +865,26 @@ function App() {
       />
 
       <Route
+        path="/study-abroad"
+        element={<StudyAbroad />}
+      />
+
+      <Route
+        path="/career-change"
+        element={<CareerChange />}
+  
+      />
+      <Route
+        path="/dashboard"
+        element={<DecisionDashboard />}
+      />
+
+      <Route
         path="*"
         element={<Home />}
       />
-
     </Routes>
   );
 }
-
 
 export default App;

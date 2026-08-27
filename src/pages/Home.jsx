@@ -6,8 +6,16 @@ export default function Home() {
   const navigate = useNavigate();
 
   const goToCarSimulation = () => {
-    navigate("/car");
-  };
+  navigate("/car");
+};
+
+const goToStudyAbroad = () => {
+  navigate("/study-abroad");
+};
+
+const goToCareerChange = () => {
+  navigate("/career-change");
+};
 
   return (
     <div className="home-page">
@@ -67,76 +75,96 @@ export default function Home() {
         {/* =========================
             HOW IT WORKS
         ========================== */}
-        <section className="home-explain">
+        <section className="decision-hub">
 
-          <div className="home-section-label">
-            HOW IT WORKS
-          </div>
+  <div className="home-section-label">
+    EXPLORE YOUR DECISIONS
+  </div>
 
-          <h2>
-            See the future before
-            <br />
-            making the decision.
-          </h2>
+  <h2>
+    What are you planning
+    <br />
+    for your future?
+  </h2>
 
-          <div className="home-steps">
+  <p className="decision-hub-subtitle">
+    Choose a decision and let FutureWise simulate its
+    financial impact on your future.
+  </p>
 
-            <div className="home-step">
+  <div className="decision-cards">
 
-              <div className="step-number">
-                01
-              </div>
+    {/* CAR */}
+    <div className="decision-card">
+      <div className="decision-icon">🚗</div>
 
-              <h3>
-                Tell us about yourself
-              </h3>
+      <div className="decision-card-content">
+        <span className="decision-status">
+          AVAILABLE
+        </span>
 
-              <p>
-                Enter simple information about your
-                income, savings and monthly expenses.
-              </p>
+        <h3>Car Purchase</h3>
 
-            </div>
+        <p>
+          Understand EMI, expenses, savings and
+          long-term affordability.
+        </p>
 
-
-            <div className="home-step">
-
-              <div className="step-number">
-                02
-              </div>
-
-              <h3>
-                Choose your decision
-              </h3>
-
-              <p>
-                Start with a financial decision such
-                as buying a car.
-              </p>
-
-            </div>
+        <button onClick={goToCarSimulation}>
+          Explore Car Decision →
+        </button>
+      </div>
+    </div>
 
 
-            <div className="home-step">
+    {/* STUDY ABROAD */}
+    <div className="decision-card">
+      <div className="decision-icon">🎓</div>
 
-              <div className="step-number">
-                03
-              </div>
+      <div className="decision-card-content">
+        <span className="decision-status">
+          AVAILABLE
+        </span>
 
-              <h3>
-                Explore your future
-              </h3>
+        <h3>Study Abroad</h3>
 
-              <p>
-                FutureWise simulates different possible
-                financial outcomes for you.
-              </p>
+        <p>
+          Evaluate education costs, loans, salary,
+          ROI and your financial future.
+        </p>
 
-            </div>
+        <button onClick={goToStudyAbroad}>
+          Explore Study Abroad →
+        </button>
+      </div>
+    </div>
 
-          </div>
 
-        </section>
+    {/* CAREER CHANGE */}
+    <div className="decision-card">
+      <div className="decision-icon">💼</div>
+
+      <div className="decision-card-content">
+        <span className="decision-status">
+          AVAILABLE
+        </span>
+
+        <h3>Career Change</h3>
+
+        <p>
+          Compare career transition costs, income
+          changes and long-term financial impact.
+        </p>
+
+        <button onClick={goToCareerChange}>
+          Explore Career Change →
+        </button>
+      </div>
+    </div>
+
+  </div>
+
+</section>
 
 
         {/* =========================
